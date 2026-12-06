@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:51:02.339674+00:00",
+  "updatedAt": "2026-12-06T13:04:39.329470+00:00",
   "realtime": 0,
   "7day": {
     "users": 0,
@@ -7,26 +7,26 @@
     "sessions": 0
   },
   "30day": {
-    "users": 5,
-    "newUsers": 5,
-    "views": 6,
-    "sessions": 6
+    "users": 3,
+    "newUsers": 3,
+    "views": 4,
+    "sessions": 4
   },
   "topPages": [
     {
       "label": "NYC School Budget Tracker",
-      "count": 5
+      "count": 3
     }
   ],
   "sources": [
     {
       "name": "Direct",
-      "count": 4,
+      "count": 3,
       "i": 0
     },
     {
       "name": "Organic Search",
-      "count": 2,
+      "count": 1,
       "i": 1
     }
   ]
